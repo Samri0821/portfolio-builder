@@ -1,0 +1,35 @@
+{
+  "name": "portfolio-builder",
+  "version": "1.0.0",
+  "description": "A full-stack web application that allows users to create and generate personal portfolio websites dynamically",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "portfolio",
+    "generator",
+    "web",
+    "express",
+    "nodejs",
+    "full-stack"
+  ],
+  "author": "Portfolio Builder Team",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/portfolio-builder.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/portfolio-builder/issues"
+  },
+  "homepage": "https://github.com/yourusername/portfolio-builder#readme"
+}

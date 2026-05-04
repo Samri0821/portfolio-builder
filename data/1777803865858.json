@@ -1,0 +1,10 @@
+{
+  "id": 1777803865858,
+  "name": "John Doe",
+  "bio": "Computer Science student",
+  "skills": "HTML, CSS, JavaScript",
+  "experience": "Intern at Tech Company",
+  "projects": "Portfolio Builder Project",
+  "services": "Web Development",
+  "email": "john@example.com"
+}
