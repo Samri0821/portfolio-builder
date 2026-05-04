@@ -1,6 +1,10 @@
 const express = require('express');
-const fs = require('fs');
 const path = require('path');
+const fs = require('fs');
+
+// Portfolio Builder - Interactive Multi-Page Portfolio System
+// Created by: Samri0821
+// Features: Theme selection, templates, multi-page portfolios
 
 const app = express();
 const PORT = 3000;
